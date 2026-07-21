@@ -5,10 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pallavi-kumari-tech" alt="pallavi-kumari-tech" /></a> </p>
 
-- 🌱 I’m currently learning **Git & Github**
-
-- ⚡ Fun fact **: I think I'll create something meaningful sooner**
-
 - 📫 How to reach me **pallavikumariinfoo@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
