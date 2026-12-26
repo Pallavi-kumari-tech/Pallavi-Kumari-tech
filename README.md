@@ -17,4 +17,4 @@
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pallavi-kumari-tech&show_icons=true&locale=en&layout=compact" alt="pallavi-kumari-tech" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pallavi-kumari-tech&" alt="pallavi-kumari-tech" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pallavi-kumari-tech&v=20261226" alt="pallavi-kumari-tech" /></p>
