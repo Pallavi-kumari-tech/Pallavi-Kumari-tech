@@ -17,4 +17,4 @@
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pallavi-kumari-tech&show_icons=true&locale=en&layout=compact" alt="pallavi-kumari-tech" /></p>
 
-<p><img align="center" src="https://raw.githubusercontent.com/Pallavi-Kumari-tech/Pallavi-Kumari-tech/main/ai-roadmap-activity.svg?v=b57ee76ef7eb24c3b3bbe10b7ed1ef4876131481" alt="AI Roadmap commit activity graph" /></p>
+<p><img align="center" src="https://raw.githubusercontent.com/Pallavi-Kumari-tech/Pallavi-Kumari-tech/main/ai-roadmap-activity.svg?v=da4f7ed8e01406841bdc19a1067deaed5cd8da8b" alt="GitHub contributions and streaks" /></p>
